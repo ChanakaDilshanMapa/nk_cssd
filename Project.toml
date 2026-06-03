@@ -1,0 +1,11 @@
+name = "nk_ccsd"
+uuid = "90c54d51-a98e-492c-905a-17e3210d80bc"
+authors = ["ChanakaDilshanMapa <namalisha@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+NPZ = "15e1cf62-19b3-5cfa-8e77-841668bca605"
+Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
+TensorOperations = "6aa20fa7-93e2-5fca-9bc0-fbd0db3c71a2"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
